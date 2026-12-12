@@ -74,6 +74,7 @@ Add `-IncludeExternal` if the page loads styles/scripts from external CDNs you a
 
 
 
+
 ## Platform Downloads & Release Assets
 
 - **This Platform's Release Page**: [https://github.com/souvik-dey-28/tcs-scientific-calculator-web/releases/tag/v1.0.1](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/releases/tag/v1.0.1)
